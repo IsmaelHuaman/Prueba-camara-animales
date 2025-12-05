@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Detector de Animales</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.20.0/dist/tf.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>🐾 Detector de Animales</h1>
+    </header>
+
+    <main class="main-content">
+        <div class="camera-container">
+            <div class="camera-box">
+                <video id="webcam" autoplay playsinline muted></video>
+                <div class="scan-overlay"></div>
+            </div>
+            
+            <button id="switch-camera-btn" type="button">
+                🔄
+            </button>
+        </div>
+
+        <div id="prediction-panel">
+            <div class="result-header">
+                <h2 id="result-label">Escaneando...</h2>
+                <span id="confidence-label">--%</span>
+            </div>
+            
+            <p id="scientific-label" class="scientific-text"></p>
+            
+            <div class="info-box">
+                <p id="info-text" class="description-text">
+                    Apunta la cámara hacia un animal para identificarlo.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
